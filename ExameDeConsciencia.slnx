@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ExameDeConsciencia.API/ExameDeConsciencia.API.csproj" />
+    <Project Path="src/ExameDeConsciencia.Infrastructure/ExameDeConsciencia.Infrastructure.csproj" />
+  </Folder>
+</Solution>

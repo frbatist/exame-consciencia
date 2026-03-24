@@ -1,0 +1,6 @@
+@ExameDeConsciencia.API_HostAddress = http://localhost:5011
+
+GET {{ExameDeConsciencia.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

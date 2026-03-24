@@ -1,0 +1,22 @@
+# Build
+**/bin/
+**/obj/
+
+# Segredos — nunca commitar
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+secrets.json
+
+# .NET tools
+.dotnet-tools.json
+tools/
+
+# VS / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# Logs
+*.log
